@@ -1,88 +1,722 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11110f">
-<meta name="description" content="Jonnie's Cutz — premium grooming and beauty in Accra, Ghana. Book your appointment online.">
-<title>Jonnie's Cutz | Refined Grooming. Elevated Beauty.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonnie's Cutz | Premium Grooming & Beauty in Accra</title>
+    <meta name="description" content="Experience premium grooming and beauty at Jonnie's Cutz in Accra. Explore our services, view our work and book an appointment at Abossey Okai or Zongo Market.">
+    <meta name="theme-color" content="#090909">
+    <meta property="og:title" content="Jonnie's Cutz | Refined Grooming. Elevated Beauty.">
+    <meta property="og:description" content="Premium grooming and beauty, crafted with precision in Accra, Ghana.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/logo.jpeg">
+    <link rel="icon" href="images/logo.jpeg">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-<body>
-<div class="announcement">ACCRA, GHANA <span>•</span> CRAFTING CONFIDENCE SINCE 2019</div>
+
+<body id="top">
+
+<!-- NAVIGATION -->
 <header class="site-header">
-  <a class="brand" href="#home" aria-label="Jonnie's Cutz home"><span class="brand-mark">J<span>C</span></span><span class="brand-name">JONNIE'S <b>CUTZ</b></span></a>
-  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-  <nav class="nav">
-    <a href="#experience">Experience</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#story">Our story</a><a href="#contact">Find us</a>
-    <a class="nav-book" href="#booking">Book an appointment <span>↗</span></a>
-  </nav>
+    <a class="logo" href="#top" aria-label="Jonnie's Cutz home">
+        <img src="images/logo.jpeg" alt="Jonnie's Cutz Logo">
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#special-haircut">Special Haircut</a>
+        <a href="#about-us">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-book" href="#booking">Book an Appointment <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
 </header>
-<main>
-<section class="hero" id="home">
- <div class="hero-image"></div><div class="hero-shade"></div>
- <div class="hero-content">
-  <p class="eyebrow light">THE ART OF LOOKING YOUR BEST</p>
-  <h1>Refined grooming.<br><em>Elevated beauty.</em></h1>
-  <p class="hero-copy">A considered approach to modern grooming, personal style and confidence. Welcome to the Jonnie's Cutz experience.</p>
-  <div class="hero-actions"><a class="button button-gold" href="#booking">Reserve your chair <span>↗</span></a><a class="text-link light-link" href="#services">Explore services <span>↓</span></a></div>
- </div>
- <div class="hero-foot"><span>EST. 24 NOVEMBER 2019</span><span>LARTEBIOKORSHIE · ACCRA</span></div>
- <div class="hero-side">PRECISION IN EVERY DETAIL</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Refined Grooming. Elevated Beauty.</h1>
+        <p class="hero-kicker">ACCRA · GHANA · EST. 2019</p>
+        <h2>Luxury grooming and beauty crafted with precision, sophistication, and uncompromising standards.</h2>
+        <div class="hero-actions">
+            <a class="hero-primary" href="#booking">Reserve Your Appointment <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="hero-secondary" href="#services">Explore Our Services</a>
+        </div>
+        <div class="hero-proof"><span>PRECISION</span><i></i><span>EXPERIENCE</span><i></i><span>EXCELLENCE</span></div>
+    </div>
 </section>
-<section class="intro section-pad" id="experience">
- <div class="intro-label"><span class="eyebrow">01 / THE EXPERIENCE</span><span class="line"></span></div>
- <div class="intro-main"><p class="eyebrow">MORE THAN A BARBERSHOP</p><h2>We don't simply change how you look.<br><em>We refine how you feel.</em></h2><p class="body-copy">From precision cuts and beard detailing to beauty, colour and protective styling, every service is delivered with care, craft and attention to detail.</p><a class="text-link dark-link" href="#story">Discover our story <span>↗</span></a></div>
- <div class="intro-stat"><strong>2019</strong><span>Our story began<br>in Accra, Ghana.</span></div>
+
+<!-- LUXURY SERVICES & PRICE MENU -->
+<section id="services" class="lux-services">
+
+    <div class="lux-services-header">
+        <span class="lux-eyebrow">THE JONNIE'S CUTZ EXPERIENCE</span>
+        <h2>Our <span>Services</span></h2>
+        <div class="lux-divider"><span></span></div>
+        <p>
+            Exceptional grooming. Beautiful finishes. Unmatched attention to detail.
+            Discover our range of premium grooming and beauty services.
+        </p>
+    </div>
+
+    <div class="lux-service-grid">
+
+        <!-- HAIRCUTS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">01</span>
+                <span class="lux-icon"><i class="fa-solid fa-scissors"></i></span>
+            </div>
+            <h3>Haircuts & Grooming</h3>
+            <p class="lux-description">Precision cuts and clean finishes for every style.</p>
+
+            <div class="lux-price-list">
+                <div><span>Adult Haircut</span><strong>GH₵ 70</strong></div>
+                <div><span>Kids Haircut</span><strong>GH₵ 50</strong></div>
+                <div><span>Simple Outline Design</span><strong>GH₵ 50</strong></div>
+                <div><span>Complex Outline Design</span><strong>GH₵ 100</strong></div>
+                <div><span>Haircut + Beard</span><strong>GH₵ 100</strong></div>
+                <div><span>Beard Shave</span><strong>GH₵ 30</strong></div>
+                <div><span>Beard + Edges Trim</span><strong>GH₵ 50</strong></div>
+                <div><span>Eyebrow Trim</span><strong>GH₵ 20</strong></div>
+                <div><span>Pixie Cut</span><strong>GH₵ 300</strong></div>
+                <div><span>Perm Cut</span><strong>GH₵ 100</strong></div>
+            </div>
+        </article>
+
+        <!-- COLOURING -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">02</span>
+                <span class="lux-icon"><i class="fa-solid fa-palette"></i></span>
+            </div>
+            <h3>Hair Colouring</h3>
+            <p class="lux-description">Express your style with rich colours and fresh finishes.</p>
+
+            <div class="lux-price-list">
+                <div><span>Bleach</span><strong>GH₵ 100</strong></div>
+                <div><span>Colour</span><strong>GH₵ 150</strong></div>
+                <div><span>Black Dye</span><strong>GH₵ 30</strong></div>
+                <div><span>Bleached Dreadlocks — Short</span><strong>GH₵ 100</strong></div>
+                <div><span>Bleached Dreadlocks — Long</span><strong>GH₵ 200</strong></div>
+                <div><span>Coloured Dreadlocks — Short</span><strong>GH₵ 200</strong></div>
+                <div><span>Coloured Dreadlocks — Long</span><strong>GH₵ 300</strong></div>
+                <div><span>Black Dreadlock Dye</span><strong>GH₵ 100</strong></div>
+            </div>
+        </article>
+
+        <!-- CURLS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">03</span>
+                <span class="lux-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            </div>
+            <h3>Curls & Waves</h3>
+            <p class="lux-description">Fresh texture, defined curls and polished waves.</p>
+
+            <div class="lux-price-list">
+                <div><span>Blow / Curls</span><strong>GH₵ 50</strong></div>
+                <div><span>Waves</span><strong>GH₵ 50</strong></div>
+                <div><span>Washing / Drying</span><strong>GH₵ 50</strong></div>
+                <div><span>Dreadlocks Washing</span><strong>GH₵ 70</strong></div>
+                <div><span>Dreadlocks Detox</span><strong>GH₵ 100</strong></div>
+            </div>
+        </article>
+
+        <!-- BRAIDS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">04</span>
+                <span class="lux-icon"><i class="fa-solid fa-spa"></i></span>
+            </div>
+            <h3>Braids & Styling</h3>
+            <p class="lux-description">Beautiful protective styles crafted with care.</p>
+
+            <div class="lux-price-list">
+                <div><span>Washing</span><strong>GH₵ 50</strong></div>
+                <div><span>Normal Cornrow</span><strong>GH₵ 50</strong></div>
+                <div><span>Pony</span><strong>GH₵ 130</strong></div>
+                <div><span>Rasta — Long</span><strong>GH₵ 250</strong></div>
+                <div><span>Rasta — Short</span><strong>GH₵ 200</strong></div>
+                <div><span>Cornrow — Long</span><strong>GH₵ 180</strong></div>
+                <div><span>Cornrow — Short</span><strong>GH₵ 130</strong></div>
+                <div><span>Finger Waves</span><strong>GH₵ 120</strong></div>
+                <div><span>Coiling</span><strong>GH₵ 120</strong></div>
+                <div><span>Retouching</span><strong>GH₵ 100</strong></div>
+            </div>
+        </article>
+
+        <!-- WIGS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">05</span>
+                <span class="lux-icon"><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <h3>Wigs & Installation</h3>
+            <p class="lux-description">Professional fitting and styling for a flawless look.</p>
+
+            <div class="lux-price-list">
+                <div><span>Wig Sewing</span><strong>GH₵ 150</strong></div>
+                <div><span>Wig Styling</span><strong>GH₵ 100</strong></div>
+                <div><span>Wig Straightening</span><strong>GH₵ 70</strong></div>
+                <div><span>Frontal Installation</span><strong>GH₵ 200</strong></div>
+                <div><span>Wig Fixing</span><strong>GH₵ 150</strong></div>
+            </div>
+        </article>
+
+        <!-- LOCS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">06</span>
+                <span class="lux-icon"><i class="fa-solid fa-leaf"></i></span>
+            </div>
+            <h3>Locs & Dreadlocks</h3>
+            <p class="lux-description">Maintain, refresh and style your locs with precision.</p>
+
+            <div class="lux-price-list">
+                <div><span>Fresh Locs</span><strong>GH₵ 500–600</strong></div>
+                <div><span>Interlocking</span><strong>GH₵ 150–200</strong></div>
+                <div><span>Locs Styling</span><strong>GH₵ 40</strong></div>
+            </div>
+        </article>
+
+        <!-- NAILS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">07</span>
+                <span class="lux-icon"><i class="fa-regular fa-gem"></i></span>
+            </div>
+            <h3>Nails</h3>
+            <p class="lux-description">Elegant nail care for a neat, polished appearance.</p>
+
+            <div class="lux-price-list">
+                <div><span>Acrylic Nails</span><strong>GH₵ 150</strong></div>
+                <div><span>Stick-on with Design</span><strong>GH₵ 80</strong></div>
+                <div><span>Stick-on without Design</span><strong>GH₵ 60</strong></div>
+                <div><span>Toe Nails</span><strong>GH₵ 50</strong></div>
+                <div><span>Normal Nail</span><strong>GH₵ 30</strong></div>
+            </div>
+        </article>
+
+        <!-- MANICURE & PEDICURE -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">08</span>
+                <span class="lux-icon"><i class="fa-solid fa-hand-sparkles"></i></span>
+            </div>
+            <h3>Manicure & Pedicure</h3>
+            <p class="lux-description">Thoughtful hand and foot care with a refined finish.</p>
+
+            <div class="lux-price-list">
+                <div><span>Pedicure</span><strong>GH₵ 150</strong></div>
+                <div><span>Manicure</span><strong>GH₵ 100</strong></div>
+            </div>
+        </article>
+
+        <!-- LASHES & BROWS -->
+        <article class="lux-service-card">
+            <div class="lux-card-top">
+                <span class="lux-number">09</span>
+                <span class="lux-icon"><i class="fa-regular fa-eye"></i></span>
+            </div>
+            <h3>Lashes & Brows</h3>
+            <p class="lux-description">The finishing touches that complete your look.</p>
+
+            <div class="lux-price-list">
+                <div><span>Strip Lash</span><strong>GH₵ 40</strong></div>
+                <div><span>Lash Fixing</span><strong>GH₵ 80</strong></div>
+                <div><span>Eyebrow Trimming</span><strong>GH₵ 20</strong></div>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="lux-service-note">
+        <i class="fa-solid fa-circle-info"></i>
+        <p>
+            <strong>A little note:</strong> Prices may vary depending on hair length,
+            style complexity and service requirements. Longer hair may attract
+            additional charges. Please confirm your final price before your appointment.
+        </p>
+    </div>
+
+    <div class="lux-services-cta">
+        <span>YOUR STYLE. YOUR SIGNATURE.</span>
+        <h3>Ready for your next look?</h3>
+        <p>Let our team give you the premium grooming and beauty experience you deserve.</p>
+    </div>
 </section>
-<section class="services section-pad" id="services">
- <div class="section-heading"><div><p class="eyebrow">02 / THE MENU</p><h2>Considered care.<br><em>Exceptional results.</em></h2></div><p class="body-copy">Explore our grooming and beauty menu. Prices are in Ghana cedis (GH₵). Longer hair and complex styles may attract additional charges.</p></div>
- <div class="service-grid">
-  <article class="service-card"><div class="service-top"><span>01</span><span>✳</span></div><h3>Haircuts & Grooming</h3><p>Precision cuts and clean finishes for every style.</p><ul><li>Adult Haircut <b>GH₵ 70</b></li><li>Kids Haircut <b>GH₵ 50</b></li><li>Simple Outline Design <b>GH₵ 50</b></li><li>Complex Outline Design <b>GH₵ 100</b></li><li>Haircut + Beard <b>GH₵ 100</b></li><li>Beard Shave <b>GH₵ 30</b></li><li>Beard + Edges Trim <b>GH₵ 50</b></li><li>Eyebrow Trim <b>GH₵ 20</b></li><li>Pixie Cut <b>GH₵ 300</b></li><li>Perm Cut <b>GH₵ 100</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>02</span><span>✳</span></div><h3>Hair Colouring</h3><p>Express your style with rich colours and fresh finishes.</p><ul><li>Bleach <b>GH₵ 100</b></li><li>Colour <b>GH₵ 150</b></li><li>Black Dye <b>GH₵ 30</b></li><li>Bleached Dreadlocks — Short <b>GH₵ 100</b></li><li>Bleached Dreadlocks — Long <b>GH₵ 200</b></li><li>Coloured Dreadlocks — Short <b>GH₵ 200</b></li><li>Coloured Dreadlocks — Long <b>GH₵ 300</b></li><li>Black Dreadlock Dye <b>GH₵ 100</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>03</span><span>✳</span></div><h3>Curls & Waves</h3><p>Fresh texture, defined curls and polished waves.</p><ul><li>Blow / Curls <b>GH₵ 50</b></li><li>Waves <b>GH₵ 50</b></li><li>Washing / Drying <b>GH₵ 50</b></li><li>Dreadlocks Washing <b>GH₵ 70</b></li><li>Dreadlocks Detox <b>GH₵ 100</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>04</span><span>✳</span></div><h3>Braids & Styling</h3><p>Beautiful protective styles crafted with care.</p><ul><li>Washing <b>GH₵ 50</b></li><li>Normal Cornrow <b>GH₵ 50</b></li><li>Pony <b>GH₵ 130</b></li><li>Rasta — Long <b>GH₵ 250</b></li><li>Rasta — Short <b>GH₵ 200</b></li><li>Cornrow — Long <b>GH₵ 180</b></li><li>Cornrow — Short <b>GH₵ 130</b></li><li>Finger Waves <b>GH₵ 120</b></li><li>Coiling <b>GH₵ 120</b></li><li>Retouching <b>GH₵ 100</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>05</span><span>✳</span></div><h3>Wigs & Installation</h3><p>Professional fitting and styling for a flawless finish.</p><ul><li>Wig Sewing <b>GH₵ 150</b></li><li>Wig Styling <b>GH₵ 100</b></li><li>Wig Straightening <b>GH₵ 70</b></li><li>Frontal Installation <b>GH₵ 200</b></li><li>Wig Fixing <b>GH₵ 150</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>06</span><span>✳</span></div><h3>Locs & Dreadlocks</h3><p>Maintain, refresh and style your locs with precision.</p><ul><li>Fresh Locs <b>GH₵ 500–600</b></li><li>Interlocking <b>GH₵ 150–200</b></li><li>Locs Styling <b>GH₵ 40</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>07</span><span>✳</span></div><h3>Nails</h3><p>Elegant nail care for a neat, polished appearance.</p><ul><li>Acrylic Nails <b>GH₵ 150</b></li><li>Stick-on with Design <b>GH₵ 80</b></li><li>Stick-on without Design <b>GH₵ 60</b></li><li>Toe Nails <b>GH₵ 50</b></li><li>Normal Nail <b>GH₵ 30</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>08</span><span>✳</span></div><h3>Manicure & Pedicure</h3><p>Thoughtful hand and foot care with a refined finish.</p><ul><li>Pedicure <b>GH₵ 150</b></li><li>Manicure <b>GH₵ 100</b></li></ul></article>
-  <article class="service-card"><div class="service-top"><span>09</span><span>✳</span></div><h3>Lashes & Brows</h3><p>The finishing touches that complete your look.</p><ul><li>Strip Lash <b>GH₵ 40</b></li><li>Lash Fixing <b>GH₵ 80</b></li><li>Eyebrow Trimming <b>GH₵ 20</b></li></ul></article>
- </div>
- <div class="special-menu"><div><p class="eyebrow">THE SIGNATURE EDIT</p><h3>Jonnie's <em>Special Haircut</em></h3><p>A dedicated menu for clients requesting Jonnie's Special Haircut and exclusive colouring services. Prices for long hair are double the listed price.</p></div><div class="special-list"><h4>Special Haircuts & Grooming</h4><ul><li>Adult Haircut <b>GH₵ 100</b></li><li>Kids Haircut <b>GH₵ 70</b></li><li>Haircut + Dye <b>GH₵ 150</b></li><li>Haircut with Beard <b>GH₵ 120</b></li><li>Beard Shave <b>GH₵ 50</b></li><li>Beard Shave + Edges Trim <b>GH₵ 70</b></li><li>Pixie Cut <b>GH₵ 300</b></li></ul></div><div class="special-list"><h4>Special Colouring</h4><ul><li>Bleach <b>GH₵ 200</b></li><li>Colour <b>GH₵ 300</b></li><li>Black Dye <b>GH₵ 50</b></li><li>Bleach Dread — Short <b>GH₵ 150</b></li><li>Bleach Dread — Long <b>GH₵ 250</b></li><li>Colour Dread — Short <b>GH₵ 350</b></li><li>Colour Dread — Long <b>GH₵ 400</b></li><li>Dyeing Dread Black <b>GH₵ 150</b></li></ul></div></div>
- <p class="price-note">Prices may vary depending on hair length, style complexity and service requirements. Please confirm your final price before your appointment.</p>
+
+<!-- JONNIE'S SPECIAL HAIRCUT PRICE LIST -->
+<section class="special-haircut-menu" id="special-haircut">
+
+    <div class="special-menu-header">
+        <span class="special-eyebrow">EXCLUSIVE GROOMING EXPERIENCE</span>
+        <h2>Jonnie's <span>Special Haircut</span></h2>
+        <p>
+            A dedicated price list for clients requesting Jonnie's Special Haircut
+            and exclusive colouring services.
+        </p>
+        <div class="special-divider"></div>
+    </div>
+
+    <div class="special-menu-grid">
+
+        <article class="special-menu-card">
+            <div class="special-card-heading">
+                <i class="fa-solid fa-scissors"></i>
+                <h3>Special Haircuts & Grooming</h3>
+            </div>
+
+            <div class="special-price-list">
+                <div><span>Adult Haircut</span><strong>GH₵ 100</strong></div>
+                <div><span>Kids Haircut</span><strong>GH₵ 70</strong></div>
+                <div><span>Haircut + Dye</span><strong>GH₵ 150</strong></div>
+                <div><span>Haircut with Beard</span><strong>GH₵ 120</strong></div>
+                <div><span>Beard Shave</span><strong>GH₵ 50</strong></div>
+                <div><span>Beard Shave + Edges Trim</span><strong>GH₵ 70</strong></div>
+                <div><span>Pixie Cut</span><strong>GH₵ 300</strong></div>
+            </div>
+        </article>
+
+        <article class="special-menu-card">
+            <div class="special-card-heading">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Special Colouring</h3>
+            </div>
+
+            <div class="special-price-list">
+                <div><span>Bleach</span><strong>GH₵ 200</strong></div>
+                <div><span>Colour</span><strong>GH₵ 300</strong></div>
+                <div><span>Black Dye</span><strong>GH₵ 50</strong></div>
+                <div><span>Bleach Dread — Short</span><strong>GH₵ 150</strong></div>
+                <div><span>Bleach Dread — Long</span><strong>GH₵ 250</strong></div>
+                <div><span>Colour Dread — Short</span><strong>GH₵ 350</strong></div>
+                <div><span>Colour Dread — Long</span><strong>GH₵ 400</strong></div>
+                <div><span>Dyeing Dread Black</span><strong>GH₵ 150</strong></div>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="special-price-notice">
+        <i class="fa-solid fa-circle-info"></i>
+        <p>
+            <strong>Important Notice</strong><br>
+            This price list applies specifically to
+            <strong>Jonnie's Special Haircut</strong>.
+            Prices for long hair are double the listed price.
+        </p>
+    </div>
+
 </section>
-<section class="quote-band"><div class="quote-bg"></div><p class="eyebrow light">THE JONNIE'S CUTZ STANDARD</p><h2>“We rise by<br><em>lifting others.</em>”</h2><span>CRAFT · CHARACTER · COMMUNITY</span></section>
-<section class="gallery section-pad" id="work"><div class="section-heading"><div><p class="eyebrow">03 / THE CRAFT</p><h2>Our work.<br><em>Our signature.</em></h2></div><p class="body-copy">A showcase of the detail, creativity and care that goes into every appointment. Replace these sample images with your latest work.</p></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Barber precision haircut"><img src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=900&q=85" alt="Barber at work"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Grooming detail"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=85" alt="Modern barber studio"><img src="https://images.unsplash.com/photo-1593702295094-aea9c5e1b6c5?auto=format&fit=crop&w=900&q=85" alt="Hair styling"><img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?auto=format&fit=crop&w=900&q=85" alt="Barber tools and styling"></div></section>
-<section class="story section-pad" id="story"><div class="story-photo"></div><div class="story-copy"><p class="eyebrow">04 / OUR STORY</p><h2>Crafting confidence<br><em>since 2019.</em></h2><p>Founded on 24 November 2019, Jonnie's Cutz was built with a clear vision — to redefine modern grooming and beauty through excellence and structure.</p><p>Based in Accra, Ghana, we are more than a barbershop. We are a refined grooming and beauty destination where craftsmanship meets experience. We believe grooming is not routine — it is identity.</p><div class="founder"><div class="founder-initials">DJ</div><div><b>DZIKUNU JOHN</b><span>Founder & CEO, Jonnie's Cutz</span></div></div></div></section>
-<section class="reviews section-pad"><p class="eyebrow">05 / WORD OF MOUTH</p><h2>Good work speaks.<br><em>Our clients speak louder.</em></h2><div class="review-grid"><blockquote><div class="stars">★★★★★</div><p>“Professional service, clean finish and attention to detail. The experience is always worth it.”</p><cite>— CLIENT TESTIMONIAL</cite></blockquote><blockquote><div class="stars">★★★★★</div><p>“A welcoming environment and a team that takes pride in the work. Highly recommended.”</p><cite>— CLIENT TESTIMONIAL</cite></blockquote><blockquote><div class="stars">★★★★★</div><p>“From the service to the final look, everything feels considered. I will definitely be back.”</p><cite>— CLIENT TESTIMONIAL</cite></blockquote></div><p class="review-note">Replace these sample review cards with verified customer reviews before publishing.</p></section>
-<section class="booking-section section-pad" id="booking"><div class="booking-intro"><p class="eyebrow light">06 / YOUR NEXT APPOINTMENT</p><h2>Make time for<br><em>yourself.</em></h2><p>Choose your branch, barber and preferred time. Available appointments are checked live before your booking is confirmed.</p><div class="hours"><span>MON — FRI</span><b>9:00 AM — 8:00 PM</b><span>SAT — SUN</span><b>2:00 PM — 8:00 PM</b></div></div>
-<form id="booking-form" class="booking-form">
- <div class="form-heading"><span>BOOK ONLINE</span><span>ALL FIELDS REQUIRED *</span></div>
- <div class="form-grid">
-  <label>Your name *<input id="booking-name" name="name" required placeholder="Full name"></label>
-  <label>Phone number *<input id="booking-phone" name="phone" required type="tel" placeholder="0XX XXX XXXX"></label>
-  <label class="wide">Email address *<input id="booking-email" name="email" type="email" required placeholder="you@example.com"></label>
-  <label>Branch *<select id="booking-branch" required><option value="">Select branch</option></select></label>
-  <label>Barber *<select id="booking-barber" required disabled><option value="">Select barber</option></select></label>
-  <label class="wide">Service *<select id="booking-service" required><option value="">Choose a service</option><optgroup label="Haircuts & Grooming"><option>Adult Haircut</option><option>Kids Haircut</option><option>Haircut + Beard</option><option>Beard Shave</option><option>Beard + Edges Trim</option><option>Pixie Cut</option></optgroup><optgroup label="Hair & Beauty"><option>Hair Colouring</option><option>Curls & Waves</option><option>Braids & Styling</option><option>Wigs & Installation</option><option>Locs & Dreadlocks</option><option>Nails</option><option>Manicure & Pedicure</option><option>Lashes & Brows</option><option>Jonnie's Special Haircut</option></optgroup></select></label>
-  <label>Appointment date *<input id="booking-date" type="date" required></label>
-  <label>Available time *<select id="booking-time" required disabled><option value="">Select a barber and date first</option></select></label>
-  <label class="wide">Anything we should know? <textarea id="booking-message" rows="3" placeholder="Optional details about your preferred style"></textarea></label>
- </div>
- <p id="booking-availability" class="booking-availability" role="status" aria-live="polite">Select your branch, barber and appointment date to view available times.</p>
- <button id="booking-submit" class="button button-gold submit-button" type="submit" disabled>Confirm appointment <span>↗</span></button>
- <p class="form-small">Your appointment is only confirmed after the booking system accepts your selected slot.</p>
-</form></section>
-<section class="contact section-pad" id="contact"><div><p class="eyebrow">07 / COME THROUGH</p><h2>We look forward<br><em>to welcoming you.</em></h2></div><div class="contact-details"><div><span>VISIT US</span><b>Lartebiokorshie, Sabon Zongo<br>Accra, Ghana</b><a href="https://www.google.com/maps/search/?api=1&query=Lartebiokorshie+Sabon+Zongo+Accra" target="_blank" rel="noopener">Get directions ↗</a></div><div><span>OPENING HOURS</span><b>Mon–Fri: 9AM–8PM<br>Sat–Sun: 2PM–8PM</b></div><div><span>GET IN TOUCH</span><b>+233 24 223 1207<br>jonniescutz@gmail.com</b><a href="https://wa.me/233242231207" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div><div class="social-links"><a href="https://instagram.com/Jonnies_cutz" target="_blank" rel="noopener">Instagram ↗</a><a href="https://tiktok.com/@jonnies.cutz" target="_blank" rel="noopener">TikTok ↗</a></div></div></section>
-<section class="final-cta"><p class="eyebrow light">YOUR STYLE. YOUR SIGNATURE.</p><h2>Experience distinction.<br><em>Experience Jonnie's Cutz.</em></h2><a class="button button-gold" href="#booking">Book your appointment ↗</a></section>
-</main>
-<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">J<span>C</span></span><span class="brand-name">JONNIE'S <b>CUTZ</b></span></a><span>© 2026 JONNIE'S CUTZ. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></footer>
-<div id="popup" class="booking-popup" role="alert" aria-live="polite"></div>
+
+<!-- ABOUT US -->
+<section id="about-us" class="section about-us">
+    <h2 class="about-main-title">ABOUT US</h2>
+    <h3 class="about-tagline">Crafting Confidence Since 2019</h3>
+
+    <div class="about-us-content">
+        <p>
+            Founded on <strong>24 November 2019</strong>, Jonnie’s Cutz was built
+            with a clear vision — to redefine modern grooming and beauty through
+            excellence and structure.
+        </p>
+
+        <p>
+            Based in the heart of <strong>Accra, Ghana</strong>, we are more than
+            a barbershop. We are a refined grooming and beauty destination where
+            craftsmanship meets experience.
+        </p>
+
+        <p class="about-highlight">We believe grooming is not routine — it is identity.</p>
+    </div>
+</section>
+
+<!-- ABOUT FOUNDER -->
+<section id="about" class="section about-section">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/About-Image.jpeg" alt="Founder">
+        </div>
+
+        <div class="about-text">
+            <h2>About The Founder</h2>
+            <h3>DZIKUNU JOHN - Founder & C.E.O of JONNIE'S CUTZ</h3>
+            <p>
+                I founded <strong>JONNIE'S CUTZ</strong> to transform everyday
+                grooming into a refined, confidence-boosting experience.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+    <h2>Our Work</h2>
+
+    <div class="gallery-container">
+
+        <!-- IMAGES -->
+        <img src="images/Image1.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image2.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image4.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image5.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image6.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image7.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image8.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image9.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image10.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image11.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image12.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image13.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image14.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image15.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image16.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image17.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image18.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image19.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+        <img src="images/Image20.jpeg" class="gallery-img" alt="Jonnie's Cutz work">
+
+        <!-- VIDEOS -->
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/1.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/2.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/3.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/4.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/5.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/6.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/7.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/8.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/9.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/10.mp4" type="video/mp4">
+        </video>
+
+        <video class="gallery-img" autoplay muted loop playsinline>
+            <source src="videos/wadud.mp4" type="video/mp4">
+        </video>
+
+    </div>
+</section>
+
+<!-- EMPOWERMENT SECTION -->
+<section class="section empowerment-section">
+    <h2>EMPOWERMENT SECTION</h2>
+    <h3 class="empowerment-subtitle">Building Future Professionals</h3>
+
+    <div class="empowerment-content">
+        <p>
+            Beyond delivering excellence, we invest in the next generation.
+            Through our apprenticeship programs, we empower young talents with
+            practical skills, discipline, and industry knowledge — shaping leaders
+            in the beauty and grooming space.
+        </p>
+
+        <p class="empowerment-highlight">
+            We don't just serve the community. We develop it.
+        </p>
+    </div>
+</section>
+
+<!-- BRAND STATEMENT -->
+<section class="section brand-statement">
+    <h2 class="brand-title">BRAND STATEMENT</h2>
+
+    <p class="brand-text">
+        At <span class="brand-highlight">Jonnie's Cutz</span>,
+        we do not simply cut hair —
+    </p>
+
+    <p class="brand-highlight">We refine presence.</p>
+</section>
+
+<!-- FINAL CTA SECTION -->
+<section class="final-cta">
+    <div class="cta-content">
+        <h2>
+            Experience distinction.<br>
+            Experience precision.<br>
+            <span>Experience Jonnie's Cutz.</span>
+        </h2>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-info">
+        <p><strong>Address:</strong> Lartebiokorshie, Sabon Zongo, Accra</p>
+        <p><strong>Working Days:</strong> Mon-Fri: 9AM-8PM | Sat-Sun: 2PM-8PM</p>
+    </div>
+
+    <div class="social-premium">
+
+        <a href="https://wa.me/233242231207"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn whatsapp"
+           aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://instagram.com/Jonnies_cutz"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn instagram"
+           aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://tiktok.com/@jonnies.cutz"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn tiktok"
+           aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <a href="mailto:jonniescutz@gmail.com"
+           class="social-btn email"
+           aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+    </div>
+</section>
+
+<!-- PREMIUM PRELOADER -->
+<div id="preloader">
+    <div class="loader-content">
+
+        <div class="loader-logo">
+            <span class="loader-j">J</span>
+            <span class="loader-c">C</span>
+        </div>
+
+        <h1>JONNIE'S <span>CUTZ</span></h1>
+
+    
+
+        <div class="loader-line">
+            <div class="loader-progress"></div>
+        </div>
+
+        <p class="loader-text">PREPARING YOUR EXPERIENCE</p>
+
+    </div>
+</div>
+
+<!-- FULL PAGE BACKGROUND VIDEO -->
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="videos/Background video.mp4" type="video/mp4">
+</video>
+
+
+
+<!-- BOOKING SECTION -->
+<section class="section" id="booking">
+
+    <h2>Book Appointment</h2>
+
+    <form id="booking-form">
+
+        <!-- CUSTOMER DETAILS -->
+        <input
+            type="text"
+            id="booking-name"
+            name="name"
+            placeholder="Your Name"
+            autocomplete="name"
+            required
+        >
+
+        <input
+            type="tel"
+            id="booking-phone"
+            name="phone"
+            placeholder="Phone Number"
+            autocomplete="tel"
+            required
+        >
+
+        <div class="form-group">
+            <label for="booking-email">Email Address</label>
+            <input
+                type="email"
+                id="booking-email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+            >
+        </div>
+
+        <!-- BRANCH SELECTION -->
+        <label for="booking-branch">Choose Your Branch</label>
+
+        <select name="branch" id="booking-branch" required>
+            <option value="">Select Branch</option>
+            <option value="Abossey Okai">Abossey Okai</option>
+            <option value="Zongo Market">Zongo Market</option>
+        </select>
+
+        <!-- BARBER SELECTION -->
+        <label for="booking-barber">Choose Your Barber</label>
+
+        <select name="barber" id="booking-barber" required disabled>
+            <option value="">Select a branch first</option>
+        </select>
+
+        <!-- SERVICE SELECTION -->
+        <label for="booking-service">Choose Your Service</label>
+
+        <select name="service" id="booking-service" required>
+            <option value="">Select Service</option>
+            <option>Adult Haircut</option>
+            <option>Kids Haircut</option>
+            <option>Haircut + Beard</option>
+            <option>Haircut + Dye</option>
+            <option>Beard Shave</option>
+            <option>Beard Shave + Edges Trim</option>
+            <option>Pixie Cut</option>
+            <option>Simple Outline Design</option>
+            <option>Complex Outline Design</option>
+            <option>Bleach</option>
+            <option>Colour</option>
+            <option>Black Dye</option>
+            <option>Bleach Dread (Short)</option>
+            <option>Bleach Dread (Long)</option>
+            <option>Colour Dread (Short)</option>
+            <option>Colour Dread (Long)</option>
+            <option>Dyeing Dread Black</option>
+            <option>Blow / Curls</option>
+            <option>Waves</option>
+            <option>Washing / Drying</option>
+            <option>Dreadlocks Washing</option>
+            <option>Dreadlocks Detox</option>
+            <option>Washing</option>
+            <option>Normal Cornrow</option>
+            <option>Pony</option>
+            <option>Rasta Long</option>
+            <option>Rasta Short</option>
+            <option>Cornrow Long</option>
+            <option>Cornrow Short</option>
+            <option>Finger Waves</option>
+            <option>Coiling</option>
+            <option>Retouching</option>
+            <option>Wig Sewing</option>
+            <option>Wig Styling</option>
+            <option>Wig Straightening</option>
+            <option>Frontal Installation</option>
+            <option>Wig Fixing</option>
+            <option>Fresh Locs</option>
+            <option>Interlocking</option>
+            <option>Locs Styling</option>
+            <option>Acrylic Nails</option>
+            <option>Stick-on with Design</option>
+            <option>Stick-on without Design</option>
+            <option>Toe Nails</option>
+            <option>Normal Nails</option>
+            <option>Pedicure</option>
+            <option>Manicure</option>
+            <option>Strip Lash</option>
+            <option>Lash Fixing</option>
+            <option>Eyebrow Trimming</option>
+        </select>
+
+        <!-- APPOINTMENT DATE -->
+        <label for="booking-date">Appointment Date</label>
+
+        <input
+            type="date"
+            name="date"
+            id="booking-date"
+            required
+        >
+
+        <!-- APPOINTMENT TIME -->
+        <label for="booking-time">Available Appointment Time</label>
+
+        <select
+            name="time"
+            id="booking-time"
+            required
+            disabled
+        >
+            <option value="">Select a date first</option>
+        </select>
+
+        <!-- AVAILABILITY MESSAGE -->
+        <div
+            id="booking-availability"
+            class="booking-availability"
+            aria-live="polite"
+        >
+            Select an appointment date to view available times.
+        </div>
+
+        <!-- ADDITIONAL NOTES -->
+        <textarea
+            name="message"
+            id="booking-message"
+            placeholder="Additional Notes"
+        ></textarea>
+
+        <!-- SUBMIT -->
+        <button
+            type="submit"
+            id="booking-submit"
+            disabled
+        >
+            Book Now
+        </button>
+
+    </form>
+</section>
+
+<!-- BOOKING CONFIRMATION POPUP -->
+<div id="popup" class="popup" role="status" aria-live="polite">
+    <p>✅ Booking Successful!</p>
+</div>
+
+
+<!-- JAVASCRIPT FILES: KEEP THIS ORDER -->
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="script.js"></script>
 <script src="booking.js"></script>
-</body></html>
+</body>
+</html>

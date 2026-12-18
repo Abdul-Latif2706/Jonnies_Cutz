@@ -1,9 +1,80 @@
-(() => {
- const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('.nav');
- toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
- nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
- const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
- document.querySelectorAll('.service-card,.gallery-grid img,.review-grid blockquote,.story-copy,.intro-main').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
- document.querySelectorAll('.gallery-grid img').forEach(img=>img.addEventListener('click',()=>{const overlay=document.createElement('div');overlay.className='lightbox';overlay.innerHTML='<button aria-label="Close">×</button><img alt="">';overlay.querySelector('img').src=img.src;overlay.querySelector('button').onclick=()=>overlay.remove();overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};document.body.append(overlay)}));
- const style=document.createElement('style');style.textContent='.lightbox{position:fixed;inset:0;background:#000e;z-index:200;display:grid;place-items:center;padding:5vw}.lightbox img{max-width:90vw;max-height:85vh;object-fit:contain}.lightbox button{position:absolute;right:25px;top:15px;background:none;border:0;color:white;font-size:40px;cursor:pointer}';document.head.append(style);
-})();
+
+
+
+// ===============================
+// FULLSCREEN GALLERY POPUP
+// ===============================
+const galleryItems = document.querySelectorAll(".gallery-img");
+
+const popup = document.createElement("div");
+popup.classList.add("fullscreen-popup");
+popup.style.display = "none";
+popup.innerHTML = `
+    <span class="close-popup">&times;</span>
+    <div class="popup-container"></div>
+`;
+document.body.appendChild(popup);
+
+const popupContainer = popup.querySelector(".popup-container");
+const closePopup = popup.querySelector(".close-popup");
+
+galleryItems.forEach(item => {
+    item.addEventListener("click", () => {
+        popupContainer.innerHTML = "";
+        if(item.tagName === "IMG"){
+            const img = document.createElement("img");
+            img.src = item.src;
+            popupContainer.appendChild(img);
+        } else if(item.tagName === "VIDEO"){
+            const video = document.createElement("video");
+            const source = item.querySelector("source");
+            video.src = source ? source.src : item.src;
+            video.controls = true;
+            video.autoplay = true;
+            video.loop = true;
+            video.muted = false;
+            popupContainer.appendChild(video);
+        }
+        popup.style.display = "flex";
+    });
+});
+
+closePopup.addEventListener("click", () => {
+    popup.style.display = "none";
+    popupContainer.innerHTML = "";
+});
+popup.addEventListener("click", e => {
+    if(e.target === popup){
+        popup.style.display = "none";
+        popupContainer.innerHTML = "";
+    }
+});
+
+// JONNIE'S CUTZ PRELOADER
+
+window.addEventListener("load", function () {
+    const preloader = document.getElementById("preloader");
+
+    if (preloader) {
+        setTimeout(function () {
+            preloader.classList.add("hide-loader");
+
+            setTimeout(function () {
+                preloader.style.display = "none";
+            }, 800);
+
+        }, 1200);
+    }
+});
+
+// Close the gallery viewer with the Escape key.
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        const viewer = document.querySelector(".fullscreen-popup");
+        if (viewer) {
+            viewer.style.display = "none";
+            const container = viewer.querySelector(".popup-container");
+            if (container) container.replaceChildren();
+        }
+    }
+});
